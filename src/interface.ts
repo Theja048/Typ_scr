@@ -74,3 +74,47 @@ const testconfig:config = {
 
 const {url,timeout,isHeadless} = testconfig; //destructuring assignment
 console.log(testconfig.url);
+
+
+interface TestCase{
+    id:number,
+    name:string,
+    passed:boolean,
+    executionTime:number,
+    Retrycount?:number,
+    SkipReason?:string,
+    AssignedTo?:string
+}
+const TestSuite:TestCase[] = [
+    {
+        id:101,
+        name:'loginTest',
+        passed:true,
+        executionTime:2000,
+        AssignedTo:"rg"
+
+    },
+    {
+        id:102,
+        name:'REGTest',
+        passed:true,
+        executionTime:1500,
+        Retrycount:1,
+        AssignedTo:"rg"
+
+    },
+    {
+        id:103,
+        name:'SearchTest',
+        passed:true,
+        executionTime:3000,
+        SkipReason:"Dependent on login test",
+        AssignedTo:"rg"
+
+    }
+]
+
+TestSuite.forEach((test,index) =>{
+    console.log(`Testcase ID: ${index+1}.${test.id} || Name: ${test.name} ||  Execution Time: ${test.executionTime}ms || Retry Count: ${test.Retrycount} || Skip Reason: ${test.SkipReason} || Assigned To: ${test.AssignedTo}`)
+
+})
