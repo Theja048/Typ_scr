@@ -1,0 +1,8 @@
+async : this function has waiter to bring food
+await: wait for waiter to bring THIS item
+promise: the waiter's promise to bring food
+
+
+//without async and await // ex: a webpage without loading run instant
+
+using await it first waits and will run
