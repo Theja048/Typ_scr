@@ -118,3 +118,31 @@ TestSuite.forEach((test,index) =>{
     console.log(`Testcase ID: ${index+1}.${test.id} || Name: ${test.name} ||  Execution Time: ${test.executionTime}ms || Retry Count: ${test.Retrycount} || Skip Reason: ${test.SkipReason} || Assigned To: ${test.AssignedTo}`)
 
 })
+
+
+interface Person{
+    firstName:string,
+    lastName:string,
+    age:number
+    greet:()=>void
+}
+
+class Organization implements Person{
+    firstName:string
+    lastName:string
+    age:number
+
+    constructor(firstName:string, lastName:string, age:number){
+    this.firstName=firstName,
+    this.lastName=lastName,
+    this.age=age
+    }
+    greet() {
+        console.log(`${this.firstName} || ${this.lastName}`)
+    }
+}
+
+let o = new Organization("rjj","gh",23);
+o.greet();
+
+

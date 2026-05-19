@@ -22,9 +22,6 @@ function fizzbuzz(num:number):number | string{
         return num
     }
 
-
-   
-
 }
 
 for (let i=1; i<=20; i++){
@@ -89,5 +86,54 @@ function countResults(results: boolean[]): void {
 
 countResults([true, false, true, true, false]);
 
+
+
+const largArr:number[] = [9,81,7,2,4,5]
+let largest = Math.min(...largArr)
+console.log(largest)
+
+
+function countresults(results:boolean[]):void{
+
+    let passcount =0;
+    let failcount = 0;
+
+    results.forEach((result) =>{
+
+        if(result===true){
+            passcount++
+        }else{
+            failcount++
+        }
+    })
+    console.log(`passed:${passcount} || failed:${failcount}`)
+
+}
+countresults([true,false,true,false,true,true])
+
+
+//reverse a string
+
+function rev(unname:string) : string | boolean {
+
+    let reverse:string="";
+
+    for(let i=unname.length-1; i>=0;i--){
+reverse += unname[i];
+    }
+        if(reverse===unname){
+    console.log(`It is palindrome: ${unname}`)
+    return true
+}else{
+    console.log(`It is not palindrome: ${unname}`)
+    
+}
+ 
+
+return reverse
+
+}
+console.log(rev("hello"))
+console.log(rev("racecar"))
 
 

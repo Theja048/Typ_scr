@@ -85,3 +85,23 @@ if(result === true)
   
 })
  console.log(`Total passed tests: ${passcount}`);
+
+
+
+
+
+function objectrec(obj1:Record<string,any>, obj2:Record<string,any>):Record<string,any>{
+    return{...obj1,...obj2};
+}
+    let obj1={a:1,b:2}
+    let obj2={c:3,d:4}
+const mergObj = objectrec(obj1,obj2)
+    console.log(mergObj)
+
+
+
+
+
+
+
+
