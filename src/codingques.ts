@@ -128,8 +128,6 @@ reverse += unname[i];
     console.log(`It is not palindrome: ${unname}`)
     
 }
- 
-
 return reverse
 
 }
